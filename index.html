@@ -244,7 +244,7 @@ const play='<svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg>';
 $('grid').innerHTML=ads.map((a,i)=>`<button type="button" class="card" data-i="${i}" data-c="${a.c}" aria-label="Play ${a.t} ad">
   <img src="media/${a.s}.jpg" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="media/loop-${a.s}.mp4"></video>
   <span class="shade"></span><span class="cat">${a.c}</span><span class="play">${play}</span>
-  <span class="info"><span class="h">${a.t}</span><span class="p">${a.d}</span><span class="chips"><span>${a.f}</span><span>${a.l}</span></span></span></button>`).join('');
+  <span class="info"><span class="h">${a.t}</span><span class="p">${a.d}</span><span class="chips"><span>${a.f}</span><span>${a.l}</span><span>1080p</span></span></span></button>`).join('');
 // filters
 const fb=[...document.querySelectorAll('#filters button')];
 fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.setAttribute('aria-pressed',x===b));
