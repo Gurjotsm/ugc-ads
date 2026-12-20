@@ -58,7 +58,7 @@ h1 em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:it
 .tag small{display:block;color:var(--mute);font-size:12px}
 .tag.t1{left:2%;bottom:70px}.tag.t2{right:0;top:40px}
 /* marquee */
-.band{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden}
+.band{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .marq{display:flex;gap:44px;padding:18px 0;white-space:nowrap;animation:m 34s linear infinite;width:max-content}
 .marq span{font-family:"Instrument Serif",Georgia,serif;font-size:28px;color:#d9d2c9}
 .marq span:nth-child(even){color:var(--hot2);font-style:italic}
@@ -111,7 +111,17 @@ h2 em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:it
 .hero .lede{color:#ddd6e3}
 .contact .mail a{color:#fff}
 .vu{display:block;font-size:13px;font-weight:600;color:var(--hot2);margin-bottom:6px}
-.vcta{margin-top:18px}
+.vcta{margin-top:8px}
+.vq{margin:18px 0 0!important;color:var(--ink)!important;font-weight:600}
+.micro{color:var(--mute);font-size:14px;margin:14px 0 0;max-width:480px}
+.hon{margin-top:-14px!important;color:#cfc8d6!important;font-size:15px!important}
+.faq{display:grid;gap:12px;max-width:820px}
+.faq details{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--hot2);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"\2013"}
+.faq details p{margin:0 0 18px;color:var(--mute)}
 .card .cat{max-width:calc(100% - 70px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nav{-webkit-backdrop-filter:none;backdrop-filter:none}
 @media(max-width:720px){
@@ -127,7 +137,7 @@ h2 em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:it
  .vw .txt{max-width:none}
 }
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .step{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:28px}
 .step .n{font-family:"Instrument Serif",Georgia,serif;font-size:54px;line-height:1;color:var(--hot2);font-style:italic}
 .step h3{margin:14px 0 6px;font-size:19px}.step p{margin:0;color:var(--mute);font-size:15px}
@@ -154,7 +164,7 @@ dialog[open]{background:#08060b}
 .vw .txt h3{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}.vw .txt p{color:var(--mute);margin:0 0 16px}
 .x{position:fixed;top:18px;right:18px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:22px;cursor:pointer}
 .navb{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:18px;cursor:pointer;flex:none}
-@media(max-width:980px){.hero .wrap{grid-template-columns:1fr}.stack{height:520px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.hero .wrap{grid-template-columns:1fr}.stack{height:520px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card .h{font-size:15px}.card .p{display:none}.steps{grid-template-columns:1fr}.nav nav a:not(.cta){display:none}.stack{height:440px}.phone{width:180px;border-radius:30px;padding:7px}.phone video{border-radius:24px}.phone.p1{margin-left:-90px}.phone.p2{margin-left:-230px}.phone.p3{margin-left:50px}.tag{display:none}.contact{padding:44px 22px}.vw{flex-direction:column;gap:14px}.vw video{height:60vh}.vw .txt{text-align:center}.vw .navb{display:none}section{padding:64px 0}}
 @media(prefers-reduced-motion:reduce){.marq{animation:none}*{transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -162,17 +172,18 @@ dialog[open]{background:#08060b}
 <body>
 <header class="nav"><div class="wrap">
   <a class="logo" href="index.html"><i>GS</i>Gurjot Singh</a>
-  <nav><a href="#premium">Premium</a><a href="#work">Samples</a><a href="#how">How it works</a><a class="cta" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20video%20for%20my%20brand">Get a free preview</a></nav>
+  <nav><a href="#premium">Premium</a><a href="#work">Samples</a><a href="#how">How it works</a><a class="cta" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20UGC%20ad%20for%20my%20brand&amp;body=Hi%20Gurjot%2C%0A%0ABrand%3A%0AProduct%20link%3A%0AMain%20benefit%20to%20lead%20with%3A%0AWhere%20it%20will%20run%20%28Reels%20/%20TikTok%20/%20Meta%20ads%29%3A%0A%0AThanks%2C">Get a free preview</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
   <div>
-    <span class="pill"><b></b>AI-made UGC-style ads for small brands</span>
+    <span class="pill"><b></b>AI-generated UGC-style ads for small brands</span>
     <h1>Ads that feel like a <em>friend&rsquo;s</em> recommendation.</h1>
-    <p class="lede">UGC-style product videos made with AI, so you get scroll-stopping ads without booking a creator or a shoot. Every ad is customised to your product and your vision, from 6 second hooks to 30 seconds and longer, with captions built in, ready for Reels, TikTok and Shorts.</p>
-    <div class="offer"><b>First preview free</b><span>I&rsquo;ll make one preview video of your product. If you like it, buy the final version. No upfront commitment.</span></div>
-    <div class="btns"><a class="btn main" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20video%20for%20my%20brand">Get my free preview</a><a class="btn alt" href="#premium">Watch the premium ad</a></div>
-    <div class="facts"><div><b>30s+</b>ad lengths on request</div><div><b>Any</b>product, customised to you</div><div><b>9:16</b>Reels, TikTok, Shorts</div></div>
+    <p class="lede">Vertical product videos for Reels, TikTok and Shorts, with a hook in the first second, captions built in, delivered in 1080p. No creator to book, no shoot to organise, and no product to ship. Every ad is customised to your product and your vision.</p>
+    <div class="offer"><b>First preview free.</b><span>You only pay if you like the final video.</span></div>
+    <div class="btns"><a class="btn main" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20UGC%20ad%20for%20my%20brand&amp;body=Hi%20Gurjot%2C%0A%0ABrand%3A%0AProduct%20link%3A%0AMain%20benefit%20to%20lead%20with%3A%0AWhere%20it%20will%20run%20%28Reels%20/%20TikTok%20/%20Meta%20ads%29%3A%0A%0AThanks%2C">Get my free preview</a><a class="btn alt" href="#work">Watch sample ads</a></div>
+    <p class="micro">Send your product link and I&rsquo;ll come back with a hook idea for your first ad. No upfront commitment.</p>
+    <div class="facts"><div><b>Free</b>first preview</div><div><b>1080p</b>9:16, ready to post</div><div><b>6&ndash;30s+</b>hooks to full spots</div></div>
   </div>
   <div class="stack" aria-hidden="true">
     <div class="phone p2"><video src="media/loop-candle-face.mp4" poster="media/candle-face.jpg" autoplay muted loop playsinline></video></div>
@@ -190,8 +201,9 @@ dialog[open]{background:#08060b}
     <span class="pill"><b></b>Premium ad &middot; Skincare: campaign spot</span>
     <h2>The full <em>premium</em> treatment.</h2>
     <p class="sub">A 24 second, multi-scene skincare spot in full 1080p: macro texture shots, golden-hour light and a clean product close. Built for brands that want their ad to look like a campaign.</p>
+    <p class="sub hon">AI-generated, so your product and packaging go in without a shoot.</p>
     <ul class="specs"><li><b>1080p</b><span>Full HD, 9:16</span></li><li><b>24s</b><span>Multi-scene edit</span></li><li><b>30s+</b><span>Longer on request</span></li></ul>
-    <a class="btn main" href="mailto:gurjotsinghmanghera@gmail.com?subject=Premium%20ad%20for%20my%20brand">Email me about a premium ad</a>
+    <a class="btn main" href="mailto:gurjotsinghmanghera@gmail.com?subject=Premium%20preview%20UGC%20ad%20for%20my%20product&amp;body=Hi%20Gurjot%2C%0A%0ABrand%3A%0AProduct%20link%3A%0AMain%20benefit%20to%20lead%20with%3A%0AWhere%20it%20will%20run%20%28Reels%20/%20TikTok%20/%20Meta%20ads%29%3A%0A%0AThanks%2C">Get a premium preview for my product</a>
   </div>
   <div class="prem-vid">
     <div class="glow"></div>
@@ -201,11 +213,11 @@ dialog[open]{background:#08060b}
 
 <section id="work"><div class="wrap">
   <div class="head">
-    <div><h2>Sample <em>ads</em></h2><p class="sub">The best moments from full sample ads. Your product, brand name and offer go where the placeholders are. These are just examples: send me any product and I&rsquo;ll make an ad for it.</p></div>
+    <div><h2>Sample <em>ads</em></h2><p class="sub">Spec samples, made to show the formats. Your product, brand name and offer go where the placeholders are, and the free preview uses your actual product. Not limited to these categories: send me any product and I&rsquo;ll make an ad for it.</p></div>
     <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
   </div>
   <div class="grid" id="grid"></div>
-  <p class="note">Tap any ad to watch it with sound.</p>
+  <p class="note">Tap to watch with sound.</p>
   <div class="long">
     <div><h3>Need a longer ad?</h3><p>I can make ads of 30 seconds or longer, from quick hooks to full story-led spots.</p></div>
     <a class="btn main" href="mailto:gurjotsinghmanghera@gmail.com?subject=Pricing%20for%20a%20UGC%20ad">Email me for pricing</a>
@@ -215,9 +227,10 @@ dialog[open]{background:#08060b}
 <section id="how" style="padding-top:20px"><div class="wrap">
   <div class="head"><div><h2>How it <em>works</em></h2><p class="sub">From product page to finished ad, with you in the loop at every step.</p></div></div>
   <div class="steps">
-    <div class="step"><div class="n">01</div><h3>Share your product</h3><p>Send your website, product photos and who your customer is.</p></div>
-    <div class="step"><div class="n">02</div><h3>Script and hook</h3><p>I write a short script around a real customer pain point, then make the video with AI, with a creator on camera or product-only.</p></div>
-    <div class="step"><div class="n">03</div><h3>Delivered ready to post</h3><p>You get a 9:16 video with captions, sized for Reels, TikTok and Shorts.</p></div>
+    <div class="step"><div class="n">01</div><h3>Share your product</h3><p>Send your website or product link, a clear product photo, and who your customer is. Nothing to ship.</p></div>
+    <div class="step"><div class="n">02</div><h3>Script and hook</h3><p>I write a short script around a real customer pain point, with a creator on camera or product-only.</p></div>
+    <div class="step"><div class="n">03</div><h3>Approve the free preview</h3><p>You see the actual video first. If you don&rsquo;t like it, you pay nothing.</p></div>
+    <div class="step"><div class="n">04</div><h3>Delivered ready to post</h3><p>Final video in 1080p, 9:16, with captions, sized for Reels, TikTok, Shorts and Meta ads.</p></div>
   </div>
   <div class="why">
     <div><b>Any length</b><span>From 6 second hooks to 30 seconds and beyond.</span></div>
@@ -227,12 +240,21 @@ dialog[open]{background:#08060b}
   </div>
 </div></section>
 
+<section id="faq" style="padding-top:20px"><div class="wrap">
+  <div class="head"><div><h2>Good to <em>know</em></h2></div></div>
+  <div class="faq">
+    <details><summary>Is this AI-generated?</summary><p>Yes. The creator, scenes and voice are AI-generated around your product, which is why there&rsquo;s no shoot, no creator booking and nothing to ship. Your packaging and branding are built into the video.</p></details>
+    <details><summary>What do you need from me?</summary><p>A product link, a clear product photo, the one benefit you want to lead with, and where the ad will run.</p></details>
+    <details><summary>What lengths and formats do I get?</summary><p>6 second hooks to 30 seconds and longer, vertical 9:16 in 1080p, with captions built in. Face or no face.</p></details>
+  </div>
+</div></section>
+
 <section id="contact" style="padding-top:20px"><div class="wrap">
   <div class="contact">
-    <h2>Get a <em>free</em> preview of your ad.</h2>
-    <p>Tell me about your product and I&rsquo;ll make one preview video for free. If you like it, buy the final version, with no upfront commitment. For pricing, reach out to me.</p>
-    <div class="btns"><a class="btn" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20video%20for%20my%20brand">Get my free preview</a><a class="btn ghost" href="https://www.linkedin.com/in/gurjot-singh-m">LinkedIn</a></div>
-    <p class="mail"><a href="mailto:gurjotsinghmanghera@gmail.com">gurjotsinghmanghera@gmail.com</a></p>
+    <h2>Want to see <em>your</em> product in one?</h2>
+    <p>Tell me about your brand and I&rsquo;ll come back with a hook idea for your first ad, with a free preview and no upfront commitment. For pricing, reach out to me.</p>
+    <div class="btns"><a class="btn" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20UGC%20ad%20for%20my%20brand&amp;body=Hi%20Gurjot%2C%0A%0ABrand%3A%0AProduct%20link%3A%0AMain%20benefit%20to%20lead%20with%3A%0AWhere%20it%20will%20run%20%28Reels%20/%20TikTok%20/%20Meta%20ads%29%3A%0A%0AThanks%2C">Get my free preview</a><a class="btn ghost" href="https://www.linkedin.com/in/gurjot-singh-m">LinkedIn</a></div>
+    <p class="mail"><a href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20UGC%20ad%20for%20my%20brand&amp;body=Hi%20Gurjot%2C%0A%0ABrand%3A%0AProduct%20link%3A%0AMain%20benefit%20to%20lead%20with%3A%0AWhere%20it%20will%20run%20%28Reels%20/%20TikTok%20/%20Meta%20ads%29%3A%0A%0AThanks%2C">gurjotsinghmanghera@gmail.com</a></p>
   </div>
 </div></section>
 
@@ -243,7 +265,7 @@ dialog[open]{background:#08060b}
   <div class="vw">
     <button class="navb" id="prev" aria-label="Previous">&larr;</button>
     <video id="dv" controls playsinline></video>
-    <div class="txt"><span class="vu" id="du"></span><h3 id="dt"></h3><p id="dd"></p><div class="chips" id="dc"></div><a class="btn main vcta" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20video%20for%20my%20brand">Get my free preview</a></div>
+    <div class="txt"><span class="vu" id="du"></span><h3 id="dt"></h3><p id="dd"></p><div class="chips" id="dc"></div><p class="vq">Want one like this for your product?</p><a class="btn main vcta" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20UGC%20ad%20for%20my%20brand&amp;body=Hi%20Gurjot%2C%0A%0ABrand%3A%0AProduct%20link%3A%0AMain%20benefit%20to%20lead%20with%3A%0AWhere%20it%20will%20run%20%28Reels%20/%20TikTok%20/%20Meta%20ads%29%3A%0A%0AThanks%2C">Get my free preview</a></div>
     <button class="navb" id="next" aria-label="Next">&rarr;</button>
   </div>
 </dialog>
@@ -251,14 +273,14 @@ dialog[open]{background:#08060b}
 <script>
 {
 const ads=[
- {s:"candle-face",u:"cosy talking-head pitch",t:"Soy candle",c:"Home",d:"Evening wind-down pitch, candle in hand.",f:"With face",l:"10s cut"},
- {s:"cat-toy",u:"problem and solution hook",t:"Cat toy",c:"Pet",d:"She hunts it like real prey.",f:"No face",l:"6s cut"},
- {s:"hair-oil",u:"before and after story",t:"Hair oil",c:"Haircare",d:"Creator on camera, dry ends to soft finish.",f:"With face",l:"10s cut"},
- {s:"candle-broll",u:"mood and ritual",t:"Soy candle",c:"Home",d:"Match strike to a glowing wooden wick.",f:"No face",l:"10s cut"},
- {s:"beard-broll",u:"hands-only routine",t:"Beard oil",c:"Grooming",d:"Moody hands-only application shots.",f:"No face",l:"8s cut"},
- {s:"dog-harness",u:"problem and solution hook",t:"Dog harness",c:"Pet",d:"Walk-time pulling problem, then the fix.",f:"With face",l:"10s cut"},
- {s:"gel-moisturizer",u:"texture demo",t:"Gel moisturizer",c:"Skincare",d:"Lightweight texture and a dewy finish.",f:"With face",l:"6s cut"},
- {s:"beard-face",u:"talking-head demo",t:"Beard oil",c:"Grooming",d:"Three drops, worked in from the roots.",f:"With face",l:"6s cut"}
+ {s:"candle-face",u:"cosy pitch, with face",t:"Soy candle pitch",c:"Home",d:"Evening wind-down pitch, candle in hand.",f:"With face",l:"10s cut"},
+ {s:"cat-toy",u:"problem/solution hook, no face",t:"Cat toy",c:"Pet",d:"She hunts it like real prey.",f:"No face",l:"6s cut"},
+ {s:"hair-oil",u:"problem to product, with face",t:"Hair oil",c:"Haircare",d:"Creator on camera, dry ends to soft finish.",f:"With face",l:"10s cut"},
+ {s:"candle-broll",u:"ambience, no face",t:"Soy candle ambience",c:"Home",d:"Match strike to a glowing wooden wick.",f:"No face",l:"10s cut"},
+ {s:"beard-broll",u:"product-only, no face",t:"Beard oil, product-only",c:"Grooming",d:"Moody hands-only application shots.",f:"No face",l:"8s cut"},
+ {s:"dog-harness",u:"problem/solution hook, with face",t:"Dog harness",c:"Pet",d:"Walk-time pulling problem, then the fix.",f:"With face",l:"10s cut"},
+ {s:"gel-moisturizer",u:"texture demo, with face",t:"Gel moisturizer",c:"Skincare",d:"Lightweight texture and a dewy finish.",f:"With face",l:"6s cut"},
+ {s:"beard-face",u:"morning routine, with face",t:"Beard oil routine",c:"Grooming",d:"Three drops, worked in from the roots.",f:"With face",l:"6s cut"}
 ];
 const $=i=>document.getElementById(i);
 const cats=["All",...new Set(ads.map(a=>a.c))];
@@ -275,11 +297,6 @@ fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.setAttribute('aria
  document.querySelectorAll('.card').forEach(c=>c.style.display=(b.dataset.c==='All'||c.dataset.c===b.dataset.c)?'':'none')}));
 // hover preview (desktop)
 const canHover=matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
-if(!canHover&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
- const io=new IntersectionObserver(es=>es.forEach(e=>{const c=e.target,v=c.querySelector('video');
-  if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().then(()=>c.classList.add('playing')).catch(()=>{})}else{v.pause();c.classList.remove('playing')}}),{threshold:.6});
- document.querySelectorAll('.card').forEach(c=>io.observe(c));
-}
 document.querySelectorAll('.card').forEach(c=>{
  const v=c.querySelector('video');
  if(canHover){c.addEventListener('mouseenter',()=>{if(!v.src)v.src=v.dataset.src;v.play().then(()=>c.classList.add('playing')).catch(()=>{})});
