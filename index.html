@@ -21,7 +21,7 @@ a{color:inherit}img,video{display:block;max-width:100%}
 .wrap{max-width:1200px;margin:0 auto;padding:0 22px}
 .serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
 /* nav */
-.nav{position:sticky;top:0;z-index:20;background:rgba(14,12,18,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(14,12,18,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{font-weight:700;text-decoration:none;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
 .logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--hot),#c2185b);display:grid;place-items:center;font-style:normal;font-size:13px;color:#fff}
@@ -105,6 +105,27 @@ h2 em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:it
 .phone.big video{border-radius:36px;height:auto;aspect-ratio:9/16}
 .phone.big:after{display:none}
 @media(max-width:980px){.prem .wrap{grid-template-columns:1fr;gap:36px}}
+
+.offer{display:flex;flex-direction:column;gap:2px;margin:0 0 24px;padding:14px 18px;border-radius:16px;background:rgba(61,220,132,.08);border:1px solid rgba(61,220,132,.3);max-width:520px}
+.offer b{color:#7ff0b0;font-size:15px}.offer span{color:#e4dfe8;font-size:15px}
+.hero .lede{color:#ddd6e3}
+.contact .mail a{color:#fff}
+.vu{display:block;font-size:13px;font-weight:600;color:var(--hot2);margin-bottom:6px}
+.vcta{margin-top:18px}
+.card .cat{max-width:calc(100% - 70px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{-webkit-backdrop-filter:none;backdrop-filter:none}
+@media(max-width:720px){
+ .hero{padding:24px 0 40px}
+ .hero .wrap{gap:18px}
+ .hero .stack{order:-1;height:300px}
+ .hero .phone{width:140px;border-radius:24px;padding:6px}.hero .phone video{border-radius:19px}.hero .phone:after{display:none}
+ .hero .phone.p1{margin-left:-70px;top:0}.hero .phone.p2{margin-left:-190px;top:30px}.hero .phone.p3{margin-left:50px;top:30px}
+ .hero:before{width:520px;height:520px;inset:-10% -40% auto auto;opacity:.6}
+ h1{margin:10px 0 14px}
+ .facts{margin-top:28px;gap:22px}
+ .card .cat{font-size:11px;padding:4px 8px}
+ .vw .txt{max-width:none}
+}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .step{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:28px}
@@ -125,7 +146,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--mute)}
 /* viewer */
 dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%}
-dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
+dialog::backdrop{background:rgba(8,6,11,.97)}
 .vw{display:flex;align-items:center;justify-content:center;gap:28px;height:100%;padding:24px}
 .vw video{height:min(86vh,760px);aspect-ratio:9/16;border-radius:26px;background:#000;box-shadow:0 40px 100px -30px rgba(0,0,0,.9)}
 .vw .txt{max-width:280px;color:var(--ink)}
@@ -140,15 +161,16 @@ dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
 <body>
 <header class="nav"><div class="wrap">
   <a class="logo" href="index.html"><i>GS</i>Gurjot Singh</a>
-  <nav><a href="#premium">Premium</a><a href="#work">Samples</a><a href="#how">How it works</a><a class="cta" href="#contact">Work with me</a></nav>
+  <nav><a href="#premium">Premium</a><a href="#work">Samples</a><a href="#how">How it works</a><a class="cta" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20video%20for%20my%20brand">Get a free preview</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
   <div>
-    <span class="pill"><b></b>Short-form video ads for small brands</span>
+    <span class="pill"><b></b>AI-made UGC-style ads for small brands</span>
     <h1>Ads that feel like a <em>friend&rsquo;s</em> recommendation.</h1>
-    <p class="lede">Vertical UGC-style product videos, from 6 second hooks to 30 seconds and longer, with a hook in the first second, captions built in, and a clear reason to buy. Ready for Instagram Reels, TikTok and YouTube Shorts.</p>
-    <div class="btns"><a class="btn main" href="#premium">Watch the premium ad</a><a class="btn alt" href="#how">How it works</a></div>
+    <p class="lede">UGC-style product videos made with AI, so you get scroll-stopping ads without booking a creator or a shoot. From 6 second hooks to 30 seconds and longer, with captions built in, ready for Reels, TikTok and Shorts.</p>
+    <div class="offer"><b>First preview free</b><span>I&rsquo;ll make one preview video of your product. If you like it, buy the final version. No upfront commitment.</span></div>
+    <div class="btns"><a class="btn main" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20video%20for%20my%20brand">Get my free preview</a><a class="btn alt" href="#premium">Watch the premium ad</a></div>
     <div class="facts"><div><b>30s+</b>ad lengths on request</div><div><b>5</b>product categories</div><div><b>9:16</b>Reels, TikTok, Shorts</div></div>
   </div>
   <div class="stack" aria-hidden="true">
@@ -164,11 +186,11 @@ dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
 
 <section id="premium" class="prem"><div class="wrap">
   <div class="prem-copy">
-    <span class="pill"><b></b>Premium ad</span>
+    <span class="pill"><b></b>Premium ad &middot; Skincare: campaign spot</span>
     <h2>The full <em>premium</em> treatment.</h2>
     <p class="sub">A 24 second, multi-scene skincare spot in full 1080p: macro texture shots, golden-hour light and a clean product close. Built for brands that want their ad to look like a campaign.</p>
     <ul class="specs"><li><b>1080p</b><span>Full HD, 9:16</span></li><li><b>24s</b><span>Multi-scene edit</span></li><li><b>30s+</b><span>Longer on request</span></li></ul>
-    <a class="btn main" href="#contact">Ask about a premium ad</a>
+    <a class="btn main" href="mailto:gurjotsinghmanghera@gmail.com?subject=Premium%20ad%20for%20my%20brand">Email me about a premium ad</a>
   </div>
   <div class="prem-vid">
     <div class="glow"></div>
@@ -182,10 +204,10 @@ dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
     <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
   </div>
   <div class="grid" id="grid"></div>
-  <p class="note">Hover to preview, tap to watch with sound.</p>
+  <p class="note">Tap any ad to watch it with sound.</p>
   <div class="long">
     <div><h3>Need a longer ad?</h3><p>I can make ads of 30 seconds or longer, from quick hooks to full story-led spots.</p></div>
-    <a class="btn main" href="#contact">Ask about pricing</a>
+    <a class="btn main" href="mailto:gurjotsinghmanghera@gmail.com?subject=Pricing%20for%20a%20UGC%20ad">Email me for pricing</a>
   </div>
 </div></section>
 
@@ -193,7 +215,7 @@ dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
   <div class="head"><div><h2>How it <em>works</em></h2><p class="sub">From product page to finished ad, with you in the loop at every step.</p></div></div>
   <div class="steps">
     <div class="step"><div class="n">01</div><h3>Share your product</h3><p>Send your website, product photos and who your customer is.</p></div>
-    <div class="step"><div class="n">02</div><h3>Script and hook</h3><p>I write a short script around a real customer pain point, with a creator on camera or product-only.</p></div>
+    <div class="step"><div class="n">02</div><h3>Script and hook</h3><p>I write a short script around a real customer pain point, then make the video with AI, with a creator on camera or product-only.</p></div>
     <div class="step"><div class="n">03</div><h3>Delivered ready to post</h3><p>You get a 9:16 video with captions, sized for Reels, TikTok and Shorts.</p></div>
   </div>
   <div class="why">
@@ -206,10 +228,10 @@ dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
 
 <section id="contact" style="padding-top:20px"><div class="wrap">
   <div class="contact">
-    <h2>Want to see <em>your</em> product in one?</h2>
-    <p>Tell me about your brand and I&rsquo;ll come back with an idea for your first ad. For pricing, reach out to me.</p>
-    <div class="btns"><a class="btn" href="mailto:gurjotsinghmanghera@gmail.com?subject=UGC%20ad%20for%20my%20brand">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/gurjot-singh-m">LinkedIn</a></div>
-    <p class="mail">gurjotsinghmanghera@gmail.com</p>
+    <h2>Get a <em>free</em> preview of your ad.</h2>
+    <p>Tell me about your product and I&rsquo;ll make one preview video for free. If you like it, buy the final version, with no upfront commitment. For pricing, reach out to me.</p>
+    <div class="btns"><a class="btn" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20video%20for%20my%20brand">Get my free preview</a><a class="btn ghost" href="https://www.linkedin.com/in/gurjot-singh-m">LinkedIn</a></div>
+    <p class="mail"><a href="mailto:gurjotsinghmanghera@gmail.com">gurjotsinghmanghera@gmail.com</a></p>
   </div>
 </div></section>
 
@@ -220,7 +242,7 @@ dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
   <div class="vw">
     <button class="navb" id="prev" aria-label="Previous">&larr;</button>
     <video id="dv" controls playsinline></video>
-    <div class="txt"><h3 id="dt"></h3><p id="dd"></p><div class="chips" id="dc"></div></div>
+    <div class="txt"><span class="vu" id="du"></span><h3 id="dt"></h3><p id="dd"></p><div class="chips" id="dc"></div><a class="btn main vcta" href="mailto:gurjotsinghmanghera@gmail.com?subject=Free%20preview%20video%20for%20my%20brand">Get my free preview</a></div>
     <button class="navb" id="next" aria-label="Next">&rarr;</button>
   </div>
 </dialog>
@@ -228,13 +250,13 @@ dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
 <script>
 {
 const ads=[
- {s:"hair-oil",t:"Hair oil",c:"Haircare",d:"Creator on camera, dry ends to soft finish.",f:"With face",l:"10s cut"},
- {s:"candle-broll",t:"Soy candle",c:"Home",d:"Match strike to a glowing wooden wick.",f:"No face",l:"10s cut"},
- {s:"beard-broll",t:"Beard oil",c:"Grooming",d:"Moody hands-only application shots.",f:"No face",l:"8s cut"},
- {s:"dog-harness",t:"Dog harness",c:"Pet",d:"Walk-time pulling problem, then the fix.",f:"With face",l:"10s cut"},
- {s:"gel-moisturizer",t:"Gel moisturizer",c:"Skincare",d:"Lightweight texture and a dewy finish.",f:"With face",l:"6s cut"},
- {s:"beard-face",t:"Beard oil",c:"Grooming",d:"Three drops, worked in from the roots.",f:"With face",l:"6s cut"},
- {s:"cat-toy",t:"Cat toy",c:"Pet",d:"She hunts it like real prey.",f:"No face",l:"6s cut"}
+ {s:"hair-oil",u:"before and after story",t:"Hair oil",c:"Haircare",d:"Creator on camera, dry ends to soft finish.",f:"With face",l:"10s cut"},
+ {s:"candle-broll",u:"mood and ritual",t:"Soy candle",c:"Home",d:"Match strike to a glowing wooden wick.",f:"No face",l:"10s cut"},
+ {s:"beard-broll",u:"hands-only routine",t:"Beard oil",c:"Grooming",d:"Moody hands-only application shots.",f:"No face",l:"8s cut"},
+ {s:"dog-harness",u:"problem and solution hook",t:"Dog harness",c:"Pet",d:"Walk-time pulling problem, then the fix.",f:"With face",l:"10s cut"},
+ {s:"gel-moisturizer",u:"texture demo",t:"Gel moisturizer",c:"Skincare",d:"Lightweight texture and a dewy finish.",f:"With face",l:"6s cut"},
+ {s:"beard-face",u:"talking-head demo",t:"Beard oil",c:"Grooming",d:"Three drops, worked in from the roots.",f:"With face",l:"6s cut"},
+ {s:"cat-toy",u:"problem and solution hook",t:"Cat toy",c:"Pet",d:"She hunts it like real prey.",f:"No face",l:"6s cut"}
 ];
 const $=i=>document.getElementById(i);
 const cats=["All",...new Set(ads.map(a=>a.c))];
@@ -243,7 +265,7 @@ $('filters').innerHTML=cats.map((c,i)=>`<button type="button" data-c="${c}" aria
 const play='<svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg>';
 $('grid').innerHTML=ads.map((a,i)=>`<button type="button" class="card" data-i="${i}" data-c="${a.c}" aria-label="Play ${a.t} ad">
   <img src="media/${a.s}.jpg" alt=""><video muted loop playsinline preload="none" data-src="media/loop-${a.s}.mp4"></video>
-  <span class="shade"></span><span class="cat">${a.c}</span><span class="play">${play}</span>
+  <span class="shade"></span><span class="cat">${a.c}: ${a.u}</span><span class="play">${play}</span>
   <span class="info"><span class="h">${a.t}</span><span class="p">${a.d}</span><span class="chips"><span>${a.f}</span><span>${a.l}</span><span>1080p</span></span></span></button>`).join('');
 // filters
 const fb=[...document.querySelectorAll('#filters button')];
@@ -251,6 +273,11 @@ fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.setAttribute('aria
  document.querySelectorAll('.card').forEach(c=>c.style.display=(b.dataset.c==='All'||c.dataset.c===b.dataset.c)?'':'none')}));
 // hover preview (desktop)
 const canHover=matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!canHover&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{const c=e.target,v=c.querySelector('video');
+  if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().then(()=>c.classList.add('playing')).catch(()=>{})}else{v.pause();c.classList.remove('playing')}}),{threshold:.6});
+ document.querySelectorAll('.card').forEach(c=>io.observe(c));
+}
 document.querySelectorAll('.card').forEach(c=>{
  const v=c.querySelector('video');
  if(canHover){c.addEventListener('mouseenter',()=>{if(!v.src)v.src=v.dataset.src;v.play().then(()=>c.classList.add('playing')).catch(()=>{})});
@@ -260,7 +287,7 @@ document.querySelectorAll('.card').forEach(c=>{
 // viewer
 const dlg=$('dlg'),dv=$('dv');let cur=0;
 function vis(){return [...document.querySelectorAll('.card')].filter(c=>c.style.display!=='none').map(c=>+c.dataset.i)}
-function open(i){document.querySelectorAll('.prem video').forEach(v=>v.pause());cur=i;const a=ads[i];dv.src=`media/${a.s}.mp4`;dv.poster=`media/${a.s}.jpg`;$('dt').textContent=a.t;$('dd').textContent=a.d;
+function open(i){document.querySelectorAll('.prem video').forEach(v=>v.pause());cur=i;const a=ads[i];dv.src=`media/${a.s}.mp4`;dv.poster=`media/${a.s}.jpg`;$('dt').textContent=a.t;$('du').textContent=`${a.c}: ${a.u}`;$('dd').textContent=a.d;
  $('dc').innerHTML=`<span>${a.c}</span><span>${a.f}</span><span>${a.l}</span>`;if(!dlg.open)dlg.showModal();dv.play().catch(()=>{})}
 function step(d){const v=vis(),k=v.indexOf(cur);open(v[(k+d+v.length)%v.length])}
 $('x').addEventListener('click',()=>dlg.close());$('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
