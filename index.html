@@ -147,7 +147,7 @@ dialog::backdrop{background:rgba(5,4,8,.86);backdrop-filter:blur(8px)}
   <div>
     <span class="pill"><b></b>Short-form video ads for small brands</span>
     <h1>Ads that feel like a <em>friend&rsquo;s</em> recommendation.</h1>
-    <p class="lede">Vertical 10 to 20 second UGC-style product videos with a hook in the first second, captions built in, and a clear reason to buy. Ready for Instagram Reels, TikTok and YouTube Shorts.</p>
+    <p class="lede">Vertical UGC-style product videos, from 6 second hooks to 30 seconds and longer, with a hook in the first second, captions built in, and a clear reason to buy. Ready for Instagram Reels, TikTok and YouTube Shorts.</p>
     <div class="btns"><a class="btn main" href="#premium">Watch the premium ad</a><a class="btn alt" href="#how">How it works</a></div>
     <div class="facts"><div><b>30s+</b>ad lengths on request</div><div><b>5</b>product categories</div><div><b>9:16</b>Reels, TikTok, Shorts</div></div>
   </div>
@@ -242,7 +242,7 @@ $('marq').innerHTML=Array(2).fill(["Skincare","Haircare","Beard care","Candles",
 $('filters').innerHTML=cats.map((c,i)=>`<button type="button" data-c="${c}" aria-pressed="${i===0}">${c}</button>`).join('');
 const play='<svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg>';
 $('grid').innerHTML=ads.map((a,i)=>`<button type="button" class="card" data-i="${i}" data-c="${a.c}" aria-label="Play ${a.t} ad">
-  <img src="media/${a.s}.jpg" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="media/loop-${a.s}.mp4"></video>
+  <img src="media/${a.s}.jpg" alt=""><video muted loop playsinline preload="none" data-src="media/loop-${a.s}.mp4"></video>
   <span class="shade"></span><span class="cat">${a.c}</span><span class="play">${play}</span>
   <span class="info"><span class="h">${a.t}</span><span class="p">${a.d}</span><span class="chips"><span>${a.f}</span><span>${a.l}</span><span>1080p</span></span></span></button>`).join('');
 // filters
