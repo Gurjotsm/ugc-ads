@@ -318,7 +318,7 @@ addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowRight')step(
 <script>
 {
 // Visit and click tracking with GoatCounter (cookie-free). Set GC_CODE to the code of the GoatCounter site, e.g. "gurjotsm" for gurjotsm.goatcounter.com.
-const GC_CODE='';
+const GC_CODE='gurjot';
 const clean=v=>(v||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,60);
 let ref=clean(new URLSearchParams(location.search).get('ref'));
 try{if(ref)sessionStorage.setItem('ugc_ref',ref);else ref=clean(sessionStorage.getItem('ugc_ref'))}catch(e){}
