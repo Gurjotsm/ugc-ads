@@ -315,5 +315,29 @@ dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.classList.contains(
 addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 }
 </script>
+<script>
+{
+// Visit and click tracking with GoatCounter (cookie-free). Set GC_CODE to the code of the GoatCounter site, e.g. "gurjotsm" for gurjotsm.goatcounter.com.
+const GC_CODE='';
+const clean=v=>(v||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,60);
+let ref=clean(new URLSearchParams(location.search).get('ref'));
+try{if(ref)sessionStorage.setItem('ugc_ref',ref);else ref=clean(sessionStorage.getItem('ugc_ref'))}catch(e){}
+const q=[];
+const send=o=>{if(window.goatcounter&&goatcounter.count)goatcounter.count(o);else q.push(o)};
+if(/^[a-z0-9-]{1,63}$/.test(GC_CODE)){
+  const sc=document.createElement('script');sc.async=true;sc.src='https://gc.zgo.at/count.js';
+  sc.dataset.goatcounter='https://'+GC_CODE+'.goatcounter.com/count';
+  sc.addEventListener('load',()=>{while(q.length)send(q.shift())});
+  document.head.appendChild(sc);
+  if(ref)send({path:'brand/'+ref,title:'Page opened by '+ref,event:true});
+  document.addEventListener('click',e=>{
+    const a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(!a)return;
+    const subj=decodeURIComponent((a.href.match(/subject=([^&]*)/)||[])[1]||'');
+    const kind=/premium/i.test(subj)?'premium-preview':/pricing/i.test(subj)?'pricing':'free-preview';
+    send({path:'click/'+kind+(ref?'/'+ref:''),title:'Clicked '+kind+(ref?' ('+ref+')':''),event:true});
+  });
+}
+}
+</script>
 </body>
 </html>
